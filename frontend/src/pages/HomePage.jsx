@@ -1,12 +1,14 @@
-import PagePlaceholder from '../components/common/PagePlaceholder'
+import HeroBanner from '../components/home/HeroBanner'
+import MainInfoGrid from '../components/home/MainInfoGrid'
+import QuickAccessSection from '../components/home/QuickAccessSection'
 
 function HomePage() {
   return (
-    <PagePlaceholder
-      title="Home"
-      routePath="/"
-      description="Welcome to Agriculture Policy Intelligence & Conflict Resolver. This placeholder will host the landing overview."
-    />
+    <div>
+      <HeroBanner />
+      <QuickAccessSection />
+      <MainInfoGrid />
+    </div>
   )
 }
 

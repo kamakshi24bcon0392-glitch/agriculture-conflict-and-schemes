@@ -1,0 +1,1 @@
+category: str = "general"
