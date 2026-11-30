@@ -1,0 +1,150 @@
+{
+  "total_claims": 76,
+  "total_potential_conflicts": 6,
+  "conflicts": [
+    {
+      "conflict_id": "CONFLICT-0001",
+      "status": "potential_conflict",
+      "scheme_name": "AMI",
+      "category": "duration",
+      "attribute": "Benefit duration",
+      "claim_one": {
+        "value": "12",
+        "source": "Press Information Bureau",
+        "source_type": "government_website",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2269182&lang=1&reg=3",
+        "evidence": "References Cabinet Committee on Economic Affairs (CCEA) https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2095068&reg=3&lang=2 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2265788&reg=3&lang=1 Ministry of Agriculture and Farmers Welfare https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237739&reg=3&lang=2 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239789&reg=3&lang=2 https://sansad.in/getFile/loksabhaquestions/annex/187/AS450_OAibYg.pdf?source=pqals https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=105862&reg=3&lang=2 https://sansad.in/getFile/loksabhaquestions/annex/187/AS450_OAibYg.pdf?source=pqals https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=110936&reg=3&lang=2 https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=112426&reg=3&lang=2 https://www.pib.gov.in/FactsheetDetails.aspx?Id=149244&reg=3&lang=2 https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2244628&reg=3&lang=1 https://icar.org.in/en/agricultural-extension-division/achievements-agricultural-extension-division https://sansad.in/getFile/annex/270/AU3226_xbrVz9.pdf?source=pqars Ministry of Finance https://www.indiabudget.gov.in/doc/eb/allsbe.pdf https://www.pib.gov.in/PressReleasePage.aspx?PRID=2251315&reg=3&lang=1#:~:text=In%20this%20context%2C%20it%20is,like%20pulses%20and%20edible%20oilseeds https://sansad.in/getFile/annex/270/AU1981_EnKkCu.pdf?source=pqars#:~:text=The%20credit%20limit%20to%20all,60.50%25%20in%202016%2D17 https://www.mofpi.gov.in/sites/default/files/ob_14-15.pdf.pdf https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=106273&reg=3&lang=2#:~:text=Agricultural%20Exports%20Increase%20by%205.1,Marine%20Exports%20up%20by%2045%25&text=Agricultural%20exports%20(including%20marine)%20grew,44.8%25%20over%20the%20same%20period https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237490&reg=3&lang=1 Ministry of Chemicals and Fertilizers https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2239623&reg=3&lang=1#:~:text=Encouraging%20adoption%20of%20alternative%20fertilizers,its%20inception%20in%202015%E2%80%9316 Ministry of New and Renewable Energy https://www.pib.gov.in/PressReleasePage.aspx?PRID=2042069&reg=3&lang=2#:~:text=Posted%20On:%2006%20AUG%202024%202:56PM%20by,under%20the%20PM%2DKUSUM%20scheme%20benefiting%20the%20farmers:%2D https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2244667&reg=1&lang=1 Ministry of Consumer Affairs, Food & Public Distribution https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210211 Ministry of Cooperation https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247832&reg=3&lang=2 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245119&reg=3&lang=2 Ministry of Food Processing Industries https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2212769&reg=3&lang=2 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254015&reg=3&lang=2 Ministry of Fisheries, Animal Husbandry & Dairying https://www.pib.gov.in/PressReleasePage.aspx?PRID=2212290&reg=3&lang=2 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2225760 Ministry of Petroleum & Natural Gas https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220434&reg=3&lang=2 https://sansad.in/getFile/annex/270/AU1898_HVBDeE.pdf?source=pqars PIB Backgrounder https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=157935&ModuleId=3&reg=3&lang=1 https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2238004&reg=3&lang=2 https://www.pib.gov.in/FactsheetDetails.aspx?Id=149246&reg=37&lang=1 https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc202567565801.pdf https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179514 https://www.pib.gov.in/PressNoteDetails.aspx?id=158169&NoteId=158169&ModuleId=3&reg=3&lang=2 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2234117&reg=3&lang=1 https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=155859&ModuleId=3&reg=3&lang=2 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254015&reg=3&lang=2 https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=157597&ModuleId=3&reg=3&lang=1 https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026214789901.pdf https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157897&id=157897&reg=3&lang=2 https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2186124&reg=3&lang=2 Click here to see PDF ****** PIB Research (Release ID: 2269182) Visitor Counter : 16136 Read this release in: Urdu , हिन्दी , Bengali , Bengali-TR , Gujarati , Tamil , Malayalam Share 4884 words | 20 min read PIB Backgrounder Empowering India’s Annadatas Posted On: 05 JUN 2026 11:35AM by PIB Delhi Expanding the Scope of Farmer Empowerment Over the past 12 years, India’s agricultural sector has witnessed a comprehensive expansion in farmers’ empowerment.",
+        "document_id": "minimum_support_price"
+      },
+      "claim_two": {
+        "value": "11",
+        "source": "Press Information Bureau",
+        "source_type": "government_website",
+        "source_url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154580&lang=1&reg=1",
+        "evidence": "https://sansad.in/getFile/annex/267/AU3493_GsYTWD.pdf?source=pqars Click here to download PDF ******** Explainer 06/ Series on 11 Years of Government Santosh Kumar/ Ritu Kataria/ Anchal Patiyal (Explainer ID: 154580) Visitor Counter : 17772 Provide suggestions / comments Read this release in: Urdu , हिन्दी RTI and Contact Us WHO IS WHO AT PIB Telephone Nos of PIB Officers of Hqrs Telephone Number of Regional Branch Offices of PIB Public Grievance Officer CPIOs Appellate Authority List Information Manual Citizen Charter Transparency Audit Allocation Budget Internal Complaints Committee More GOI Links Ministry of Information and Broadcasting Ministry of Agriculture Ministry of Textiles Ministry of Commerce & Industry Ministry of Defence Ministry of Finance Ministry of Health and Family Welfare Ministry of Home Affairs Ministry of Housing and Urban Affairs Ministry of Education More Tenders Archives Terms & Conditions Help Copyright Policy Privacy Policy Hyperlinking Policy Feedback Site Map Contact Us The website belongs to Press Information Bureau, Ministry of Information and Broadcasting, Government of India Site is hosted by National Informatics Centre (NIC).",
+        "document_id": "soil_health_card"
+      },
+      "explanation": "Different values were found for the same scheme and attribute. Check beneficiary conditions, effective dates and official scheme documents before confirming a conflict."
+    },
+    {
+      "conflict_id": "CONFLICT-0002",
+      "status": "potential_conflict",
+      "scheme_name": "PM-KISAN",
+      "category": "eligibility",
+      "attribute": "Eligibility criteria",
+      "claim_one": {
+        "value": "Through the PM-KISAN Scheme, timely and transparent income support is being provided to eligible farmer families through the Direct Benefit Transfer (DBT) system, enabling farmers to increase agricultural investment and strengthen their livelihoods.",
+        "source": "Press Information Bureau",
+        "source_type": "government_website",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292460&lang=1&reg=48",
+        "evidence": "Through the PM-KISAN Scheme, timely and transparent income support is being provided to eligible farmer families through the Direct Benefit Transfer (DBT) system, enabling farmers to increase agricultural investment and strengthen their livelihoods.",
+        "document_id": "pm_kisan"
+      },
+      "claim_two": {
+        "value": "With PM-KISAN, financial assistance reaches eligible farmers directly through Aadhaar-linked bank accounts via Direct Benefit Transfer (DBT) ...",
+        "source": "AgriGoI",
+        "source_type": "social_media_search_snippet",
+        "source_url": "https://x.com/AgriGoI/status/2115321612958683174",
+        "evidence": "With PM-KISAN, financial assistance reaches eligible farmers directly through Aadhaar-linked bank accounts via Direct Benefit Transfer (DBT) ...",
+        "document_id": "x_2115321612958683174"
+      },
+      "explanation": "Different values were found for the same scheme and attribute. Check beneficiary conditions, effective dates and official scheme documents before confirming a conflict."
+    },
+    {
+      "conflict_id": "CONFLICT-0003",
+      "status": "potential_conflict",
+      "scheme_name": "PM-KISAN",
+      "category": "eligibility",
+      "attribute": "Eligibility criteria",
+      "claim_one": {
+        "value": "Through the PM-KISAN Scheme, timely and transparent income support is being provided to eligible farmer families through the Direct Benefit Transfer (DBT) system, enabling farmers to increase agricultural investment and strengthen their livelihoods.",
+        "source": "Press Information Bureau",
+        "source_type": "government_website",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292460&lang=1&reg=48",
+        "evidence": "Through the PM-KISAN Scheme, timely and transparent income support is being provided to eligible farmer families through the Direct Benefit Transfer (DBT) system, enabling farmers to increase agricultural investment and strengthen their livelihoods.",
+        "document_id": "pm_kisan"
+      },
+      "claim_two": {
+        "value": "PM-KISAN empowers eligible farmer families with ₹6,000 annually in three instalments through DBT.",
+        "source": "AgriGoI",
+        "source_type": "social_media_search_snippet",
+        "source_url": "https://x.com/AgriGoI/status/2114959191253373131",
+        "evidence": "PM-KISAN empowers eligible farmer families with ₹6,000 annually in three instalments through DBT.",
+        "document_id": "x_2114959191253373131"
+      },
+      "explanation": "Different values were found for the same scheme and attribute. Check beneficiary conditions, effective dates and official scheme documents before confirming a conflict."
+    },
+    {
+      "conflict_id": "CONFLICT-0004",
+      "status": "potential_conflict",
+      "scheme_name": "PM-KISAN",
+      "category": "eligibility",
+      "attribute": "Eligibility criteria",
+      "claim_one": {
+        "value": "Through the PM-KISAN Scheme, timely and transparent income support is being provided to eligible farmer families through the Direct Benefit Transfer (DBT) system, enabling farmers to increase agricultural investment and strengthen their livelihoods.",
+        "source": "Press Information Bureau",
+        "source_type": "government_website",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292460&lang=1&reg=48",
+        "evidence": "Through the PM-KISAN Scheme, timely and transparent income support is being provided to eligible farmer families through the Direct Benefit Transfer (DBT) system, enabling farmers to increase agricultural investment and strengthen their livelihoods.",
+        "document_id": "pm_kisan"
+      },
+      "claim_two": {
+        "value": "With PM-KISAN, financial assistance reaches eligible farmers directly through Aadhaar-linked bank accounts via Direct Benefit Transfer (DBT) ...",
+        "source": "AgriGoI",
+        "source_type": "social_media_search_snippet",
+        "source_url": "https://x.com/AgriGoI/status/2115321612958683174",
+        "evidence": "With PM-KISAN, financial assistance reaches eligible farmers directly through Aadhaar-linked bank accounts via Direct Benefit Transfer (DBT) ...",
+        "document_id": "x_2115321612958683174"
+      },
+      "explanation": "Different values were found for the same scheme and attribute. Check beneficiary conditions, effective dates and official scheme documents before confirming a conflict."
+    },
+    {
+      "conflict_id": "CONFLICT-0005",
+      "status": "potential_conflict",
+      "scheme_name": "PM-KISAN",
+      "category": "eligibility",
+      "attribute": "Eligibility criteria",
+      "claim_one": {
+        "value": "Through the PM-KISAN Scheme, timely and transparent income support is being provided to eligible farmer families through the Direct Benefit Transfer (DBT) system, enabling farmers to increase agricultural investment and strengthen their livelihoods.",
+        "source": "Press Information Bureau",
+        "source_type": "government_website",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292460&lang=1&reg=48",
+        "evidence": "Through the PM-KISAN Scheme, timely and transparent income support is being provided to eligible farmer families through the Direct Benefit Transfer (DBT) system, enabling farmers to increase agricultural investment and strengthen their livelihoods.",
+        "document_id": "pm_kisan"
+      },
+      "claim_two": {
+        "value": "PM-KISAN empowers eligible farmer families with ₹6,000 annually in three instalments through DBT.",
+        "source": "AgriGoI",
+        "source_type": "social_media_search_snippet",
+        "source_url": "https://x.com/AgriGoI/status/2114959191253373131",
+        "evidence": "PM-KISAN empowers eligible farmer families with ₹6,000 annually in three instalments through DBT.",
+        "document_id": "x_2114959191253373131"
+      },
+      "explanation": "Different values were found for the same scheme and attribute. Check beneficiary conditions, effective dates and official scheme documents before confirming a conflict."
+    },
+    {
+      "conflict_id": "CONFLICT-0006",
+      "status": "potential_conflict",
+      "scheme_name": "PM-KISAN",
+      "category": "eligibility",
+      "attribute": "Eligibility criteria",
+      "claim_one": {
+        "value": "With PM-KISAN, financial assistance reaches eligible farmers directly through Aadhaar-linked bank accounts via Direct Benefit Transfer (DBT) ...",
+        "source": "AgriGoI",
+        "source_type": "social_media_search_snippet",
+        "source_url": "https://x.com/AgriGoI/status/2115321612958683174",
+        "evidence": "With PM-KISAN, financial assistance reaches eligible farmers directly through Aadhaar-linked bank accounts via Direct Benefit Transfer (DBT) ...",
+        "document_id": "x_2115321612958683174"
+      },
+      "claim_two": {
+        "value": "PM-KISAN empowers eligible farmer families with ₹6,000 annually in three instalments through DBT.",
+        "source": "AgriGoI",
+        "source_type": "social_media_search_snippet",
+        "source_url": "https://x.com/AgriGoI/status/2114959191253373131",
+        "evidence": "PM-KISAN empowers eligible farmer families with ₹6,000 annually in three instalments through DBT.",
+        "document_id": "x_2114959191253373131"
+      },
+      "explanation": "Different values were found for the same scheme and attribute. Check beneficiary conditions, effective dates and official scheme documents before confirming a conflict."
+    }
+  ]
+}

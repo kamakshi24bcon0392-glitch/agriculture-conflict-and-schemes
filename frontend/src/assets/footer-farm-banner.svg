@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" fill="none" preserveAspectRatio="xMidYMax slice">
+  <rect width="1200" height="140" fill="#EDF3EA" />
+  <path d="M540 140C620 96 710 88 810 105C900 120 980 84 1090 92C1140 96 1175 104 1200 112V140H540Z" fill="#DCE8D6" />
+  <path d="M640 140C720 110 820 104 920 118C1015 130 1100 104 1200 114V140H640Z" fill="#C7DEC0" />
+  <path d="M740 140C840 122 960 118 1200 126V140H740Z" fill="#AED0A4" />
+
+  <!-- Subtle trees on hills -->
+  <g fill="#5F8D5B">
+    <circle cx="775" cy="96" r="16" />
+    <circle cx="764" cy="102" r="12" />
+    <circle cx="786" cy="102" r="12" />
+    <rect x="773" y="108" width="4" height="16" rx="2" fill="#3F6B3C" />
+
+    <circle cx="835" cy="88" r="20" />
+    <circle cx="822" cy="96" r="13" />
+    <circle cx="848" cy="96" r="14" />
+    <rect x="833" y="102" width="4" height="20" rx="2" fill="#3F6B3C" />
+
+    <circle cx="1095" cy="78" r="26" />
+    <circle cx="1077" cy="89" r="17" />
+    <circle cx="1113" cy="89" r="17" />
+    <rect x="1092" y="96" width="5" height="26" rx="2" fill="#3F6B3C" />
+  </g>
+
+  <!-- Minimal tractor silhouette -->
+  <g transform="translate(918, 92)" fill="#14532D">
+    <rect x="10" y="10" width="26" height="12" rx="3" />
+    <rect x="18" y="2" width="14" height="10" rx="2" fill="#2F6B43" />
+    <rect x="34" y="6" width="3" height="8" rx="1" />
+    <circle cx="12" cy="24" r="8" />
+    <circle cx="12" cy="24" r="3.5" fill="#EDF3EA" />
+    <circle cx="34" cy="26" r="5" />
+    <circle cx="34" cy="26" r="2" fill="#EDF3EA" />
+  </g>
+</svg>
