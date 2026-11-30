@@ -307,21 +307,4 @@ export const demoSources = [
       'Farmer-friendly checklist covering seed treatment, moisture conservation, and timely credit renewal.',
   },
 ]
-  {
-    id: 'dashboard',
-    title: 'Dashboard',
-    description: 'View agriculture intelligence',
-    to: '/dashboard',
-    cardBg: 'bg-[#E8F3EB] border-[#CFE5D4]',
-    iconBg: 'bg-[#D1E8D7] text-[#14532D]',
-    arrowBg: 'bg-white/80 text-[#14532D]',
-  },
-    {
-    id: 'dashboard',
-    title: 'Dashboard',
-    description: 'View agriculture intelligence',
-    to: '/dashboard',
-    cardBg: 'bg-[#E8F3EB] border-[#CFE5D4]',
-    iconBg: 'bg-[#D1E8D7] text-[#14532D]',
-    arrowBg: 'bg-white/80 text-[#14532D]',
-  },
+  
