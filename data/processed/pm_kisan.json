@@ -1,0 +1,53 @@
+
+{
+  "document_id": "PMKISAN_PIB_2292460",
+  "scheme_name": "PM-KISAN",
+  "document_type": "policy_announcement",
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "source": "Press Information Bureau",
+  "release_id": "2292460",
+  "published_date": "2026-07-31",
+  "geography": "India",
+  "policy_period": {
+    "start": "2026-27",
+    "end": "2030-31"
+  },
+  "financial_outlay": {
+    "amount": 3150000000000,
+    "currency": "INR"
+  },
+  "benefits": [
+    {
+      "type": "annual_income_support",
+      "amount": 6000,
+      "currency": "INR",
+      "frequency": "annual",
+      "instalments": 3
+    }
+  ],
+  "reported_claims": [
+    {
+      "claim": "More than 4.47 lakh crore transferred",
+      "category": "total_disbursement"
+    },
+    {
+      "claim": "More than 9.49 crore farmers benefited",
+      "category": "beneficiaries"
+    },
+    {
+      "claim": "More than 18984 crore released in 23rd instalment",
+      "category": "instalment"
+    },
+    {
+      "claim": "Women farmers received more than 1.06 lakh crore",
+      "category": "women_beneficiaries"
+    }
+  ],
+  "eligibility": [],
+  "exclusions": [],
+  "deadline": null,
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292460&lang=1&reg=48",
+  "verification_status": "government_press_release",
+  "retrieved_at": "2026-11-30"
+}
+
