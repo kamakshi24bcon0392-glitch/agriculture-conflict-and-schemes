@@ -13,24 +13,16 @@ PROCESSED_DIR = ROOT / "data" / "processed"
 RAW_DIR.mkdir(parents=True, exist_ok=True)
 PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
 
+
 sources = {
-    "pmfby_premium":
-        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237736&lang=2&reg=48",
+    "pmksy":
+        "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2279431&lang=1&reg=3",
 
-    "pmfby_overview":
-        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304549&lang=1&reg=48",
+    "kisan_credit_card":
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238004&lang=1&reg=3",
 
-    "pmfby_rules":
-        "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2197713&lang=2&reg=48",
-
-    "agriculture_infrastructure":
-        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2148521&lang=2&reg=48",
-
-    "major_agriculture_schemes":
-        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2203203&lang=1&reg=1",
-
-    "soil_health_card":
-        "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154580&lang=1&reg=1"
+    "minimum_support_price":
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2269182&lang=1&reg=3"
 }
 
 for name, url in sources.items():
