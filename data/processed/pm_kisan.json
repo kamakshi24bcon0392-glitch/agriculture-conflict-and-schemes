@@ -1,53 +1,53 @@
-
 {
-  "document_id": "PMKISAN_PIB_2292460",
-  "scheme_name": "PM-KISAN",
-  "document_type": "policy_announcement",
-  "ministry": "Ministry of Agriculture & Farmers Welfare",
-  "source": "Press Information Bureau",
-  "release_id": "2292460",
-  "published_date": "2026-07-31",
-  "geography": "India",
-  "policy_period": {
-    "start": "2026-27",
-    "end": "2030-31"
-  },
-  "financial_outlay": {
-    "amount": 3150000000000,
-    "currency": "INR"
-  },
-  "benefits": [
-    {
-      "type": "annual_income_support",
-      "amount": 6000,
-      "currency": "INR",
-      "frequency": "annual",
-      "instalments": 3
-    }
-  ],
-  "reported_claims": [
-    {
-      "claim": "More than 4.47 lakh crore transferred",
-      "category": "total_disbursement"
+    "document_id": "pm_kisan",
+    "scheme_name": "PM-KISAN",
+    "document_type": "policy_announcement",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "source": "Press Information Bureau",
+    "release_id": "2292460",
+    "published_date": "2026-07-31",
+    "geography": "India",
+    "policy_period": {
+        "start": "2026-27",
+        "end": "2030-31"
     },
-    {
-      "claim": "More than 9.49 crore farmers benefited",
-      "category": "beneficiaries"
+    "financial_outlay": {
+        "amount": 3150000000000,
+        "currency": "INR"
     },
-    {
-      "claim": "More than 18984 crore released in 23rd instalment",
-      "category": "instalment"
-    },
-    {
-      "claim": "Women farmers received more than 1.06 lakh crore",
-      "category": "women_beneficiaries"
-    }
-  ],
-  "eligibility": [],
-  "exclusions": [],
-  "deadline": null,
-  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292460&lang=1&reg=48",
-  "verification_status": "government_press_release",
-  "retrieved_at": "2026-11-30"
+    "benefits": [
+        {
+            "type": "annual_income_support",
+            "amount": 6000,
+            "currency": "INR",
+            "frequency": "annual",
+            "instalments": 3
+        }
+    ],
+    "reported_claims": [
+        {
+            "claim": "More than 4.47 lakh crore transferred",
+            "category": "total_disbursement"
+        },
+        {
+            "claim": "More than 9.49 crore farmers benefited",
+            "category": "beneficiaries"
+        },
+        {
+            "claim": "More than 18984 crore released in 23rd instalment",
+            "category": "instalment"
+        },
+        {
+            "claim": "Women farmers received more than 1.06 lakh crore",
+            "category": "women_beneficiaries"
+        }
+    ],
+    "eligibility": [],
+    "exclusions": [],
+    "deadline": null,
+    "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292460&lang=1&reg=48",
+    "verification_status": "pending_review",
+    "retrieved_at": "2026-11-30",
+    "title": "PM-KISAN Scheme",
+    "content": "Press Release Page | Press Information Bureau Ministry of Agriculture & Farmers Welfare Cabinet approves continuation of the PM-KISAN Scheme from 2026-27 to 2030-31 with a Financial Outlay of Rs.3.15 lakh crore Posted On: 31 JUL 2026 4:24PM by PIB Delhi The Union Cabinet chaired by the Prime Minister Shri Narendra Modi has approved continuation of the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) Scheme from 2026–27 to 2030–31. A total financial outlay of Rs.3.15 lakh crore has been approved for the Scheme during this period. The approval reiterates the Government’s commitment that the prosperity of farmers forms the foundation of the nation’s prosperity. Through the PM-KISAN Scheme, timely and transparent income support is being provided to eligible farmer families through the Direct Benefit Transfer (DBT) system, enabling farmers to increase agricultural investment and strengthen their livelihoods. PM-KISAN: A Successful Model of Transparent and Technology-driven Farmer Welfare The PM-KISAN Scheme was launched in February 2019. Under the Scheme, eligible landholding farmer families receive financial assistance of Rs.6,000 per year, transferred directly into their bank accounts in three equal instalments. Through Aadhaar authentication, digital verification and a robust DBT system, the Scheme has set an effective example of transparency, efficiency and accountability. Key Achievements of the PM-KISAN Scheme: More than Rs.4.47 lakh crore has been transferred directly into farmers’ bank accounts through 23 instalments under the Scheme. Under the 23rd instalment, more than 9.49 crore farmers benefited, with over Rs.18,984 crore released. During the COVID-19 pandemic, more than Rs.1.71 lakh crore was disbursed to provide financial assistance to farmers. Women farmers have received more than Rs.1.06 lakh crore under PM-KISAN, and nearly one out of every four beneficiaries is a woman farmer. Significant Role in Strengthening Agricultural Investment and Farmers’ Income: The assistance provided under PM-KISAN has enabled farmers to make timely investments in seeds, fertilizers, irrigation, agricultural machinery and other agricultural requirements. This has enhanced farmers’ productive capacity, reduced their dependence on informal credit and strengthened the financial stability of rural households. Positive Impact Confirmed through Independent Evaluations: The impact of the PM-KISAN Scheme has been assessed by various independent institutions. According to the evaluation conducted by the Development Monitoring and Evaluation Office (DMEO) of NITI Aayog: More than 92% of beneficiaries reported that they utilised the assistance amount for agricultural activities and agricultural investment. Approximately 85% of beneficiaries confirmed an improvement in agricultural income and a reduction in dependence on informal credit. During the period 2020–21 to 2025–26 , foodgrain production recorded significant growth. During this period, the area under cultivation increased by approximately 9.65% , productivity by approximately 10.53% , and total foodgrain production by approximately 21.18% , reflecting the comprehensive support being provided to farmers under PM-KISAN and the growing capacity of the agriculture sector. Direct Benefits to Farmers through Digital India The PM-KISAN Scheme is an excellent example of the effective use of Digital India. Through Aadhaar-based authentication, digital beneficiary verification and the DBT system, financial assistance is being transferred directly to farmers. The Scheme is not limited to providing financial assistance alone; it is also strengthening farmers’ confidence, self-reliance and capacity to invest in agriculture. An Important Step Towards an Atmanirbhar Bharat and Prosperous Farmers: The continued expansion of the PM-KISAN Scheme will enhance farmers’ capacity to invest in agriculture, improve productivity, help reduce agricultural risks and strengthen the rural economy. The PM-KISAN Scheme is an important pillar of the Government’s farmer-centric policies. The Scheme is aimed at empowering crores of the country’s food producers, thereby strengthening their role in India’s journey towards Viksit Bharat. **** MJPS (Release ID: 2292460) Visitor Counter : 3497 Read this release in: Malayalam , Kannada , Urdu , हिन्दी , Punjabi , Gujarati , Tamil Share 546 words | 2 min read Ministry of Agriculture & Farmers Welfare Cabinet approves continuation of the PM-KISAN Scheme from 2026-27 to 2030-31 with a Financial Outlay of Rs.3.15 lakh crore Posted On: 31 JUL 2026 4:24PM by PIB Delhi The Union Cabinet chaired by the Prime Minister Shri Narendra Modi has approved continuation of the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) Scheme from 2026–27 to 2030–31. A total financial outlay of Rs.3.15 lakh crore has been approved for the Scheme during this period. The approval reiterates the Government’s commitment that the prosperity of farmers forms the foundation of the nation’s prosperity. Through the PM-KISAN Scheme, timely and transparent income support is being provided to eligible farmer families through the Direct Benefit Transfer (DBT) system, enabling farmers to increase agricultural investment and strengthen their livelihoods. PM-KISAN: A Successful Model of Transparent and Technology-driven Farmer Welfare The PM-KISAN Scheme was launched in February 2019. Under the Scheme, eligible landholding farmer families receive financial assistance of Rs.6,000 per year, transferred directly into their bank accounts in three equal instalments. Through Aadhaar authentication, digital verification and a robust DBT system, the Scheme has set an effective example of transparency, efficiency and accountability. Key Achievements of the PM-KISAN Scheme: More than Rs.4.47 lakh crore has been transferred directly into farmers’ bank accounts through 23 instalments under the Scheme. Under the 23rd instalment, more than 9.49 crore farmers benefited, with over Rs.18,984 crore released. During the COVID-19 pandemic, more than Rs.1.71 lakh crore was disbursed to provide financial assistance to farmers. Women farmers have received more than Rs.1.06 lakh crore under PM-KISAN, and nearly one out of every four beneficiaries is a woman farmer. Significant Role in Strengthening Agricultural Investment and Farmers’ Income: The assistance provided under PM-KISAN has enabled farmers to make timely investments in seeds, fertilizers, irrigation, agricultural machinery and other agricultural requirements. This has enhanced farmers’ productive capacity, reduced their dependence on informal credit and strengthened the financial stability of rural households. Positive Impact Confirmed through Independent Evaluations: The impact of the PM-KISAN Scheme has been assessed by various independent institutions. According to the evaluation conducted by the Development Monitoring and Evaluation Office (DMEO) of NITI Aayog: More than 92% of beneficiaries reported that they utilised the assistance amount for agricultural activities and agricultural investment. Approximately 85% of beneficiaries confirmed an improvement in agricultural income and a reduction in dependence on informal credit. During the period 2020–21 to 2025–26 , foodgrain production recorded significant growth. During this period, the area under cultivation increased by approximately 9.65% , productivity by approximately 10.53% , and total foodgrain production by approximately 21.18% , reflecting the comprehensive support being provided to farmers under PM-KISAN and the growing capacity of the agriculture sector. Direct Benefits to Farmers through Digital India The PM-KISAN Scheme is an excellent example of the effective use of Digital India. Through Aadhaar-based authentication, digital beneficiary verification and the DBT system, financial assistance is being transferred directly to farmers. The Scheme is not limited to providing financial assistance alone; it is also strengthening farmers’ confidence, self-reliance and capacity to invest in agriculture. An Important Step Towards an Atmanirbhar Bharat and Prosperous Farmers: The continued expansion of the PM-KISAN Scheme will enhance farmers’ capacity to invest in agriculture, improve productivity, help reduce agricultural risks and strengthen the rural economy. The PM-KISAN Scheme is an important pillar of the Government’s farmer-centric policies. The Scheme is aimed at empowering crores of the country’s food producers, thereby strengthening their role in India’s journey towards Viksit Bharat. **** MJPS (Release ID: 2292460) Cookies on this website We use essential cookies to make this website work. We also set analytics cookies when you arrive, so we can see how the site is used and improve it - you can switch these off below or at any time from the Cookie Policy page. Cookies from embedded social media content are set only if you allow them. Read our Cookie Policy Reject optional Customise Accept all"
 }
-
